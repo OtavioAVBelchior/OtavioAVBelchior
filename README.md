@@ -118,7 +118,7 @@ Coordeno a TI respondendo direto à diretoria, com equipe de desenvolvimento e s
 ## Formação e certificações
 
 ![Cibersegurança](https://img.shields.io/badge/Tecnólogo-Cibersegurança-1F6FEB?style=flat-square)
-![Engenharia de Software](https://img.shields.io/badge/Bacharelado-Engenharia_de_Software_(cursando)-8957E5?style=flat-square)
+![Engenharia de Software](https://img.shields.io/badge/Bacharelado-Ciência_da_Computação(cursando)-8957E5?style=flat-square)
 ![Claude Code 101](https://img.shields.io/badge/Anthropic-Claude_Code_101-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code in Action](https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Linux Fundamentos](https://img.shields.io/badge/FIAP-Linux_Fundamentos-ED145B?style=flat-square)
