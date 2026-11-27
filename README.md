@@ -21,7 +21,7 @@
 - Coordeno a TI de uma indústria: infraestrutura, helpdesk, ERP próprio e automação de processos
 - Desenvolvi do zero sistemas que hoje rodam a operação da empresa: **central de atendimento WhatsApp + CRM**
 - Tecnólogo em **Cibersegurança**, com foco em segurança defensiva (blue team)
-- Cursando **Engenharia de Software**
+- Cursando **Ciência da Computação**
 - Usuário de Linux, entusiasta de open source e de automação com IA
 - Falo sobre: segurança de aplicações, integrações, infraestrutura e Linux
 
