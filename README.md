@@ -16,130 +16,118 @@
 
 ---
 
-## Sobre mim
+## O que eu faço
 
-- Coordeno a TI de uma indústria: infraestrutura, helpdesk, ERP próprio e automação de processos
-- Desenvolvi do zero o **ecossistema SIGA**, que hoje roda a operação da empresa: ERP próprio, central de atendimento WhatsApp, CRM, e-mail e sistema de propostas
-- Tecnólogo em **Cibersegurança**, com foco em segurança defensiva (blue team)
-- Cursando **Ciência da Computação**
-- Usuário de Linux, entusiasta de open source e de automação com IA
-- Falo sobre: segurança de aplicações, integrações, infraestrutura e Linux
+Coordeno a TI de uma indústria e respondo direto à diretoria. Minha rotina mistura três frentes que normalmente ficam em pessoas diferentes: **liderar a equipe e o roadmap**, **construir os sistemas** e **proteger o que está em produção**.
+
+Tecnólogo em **Cibersegurança**, cursando **Ciência da Computação**. Foco em segurança defensiva e AppSec aplicado a sistema real, não a laboratório.
+
+## Resultados na Akafloor
+
+<div align="center">
+
+| **69% do ERP próprio** | **122,4 h/mês** | **133 ataques** | **3,1 mil commits** |
+|:---:|:---:|:---:|:---:|
+| 25 de 36 submódulos ativos em nov/2026 | devolvidas à operação por automação | bloqueados em 16 dias de monitoramento | da organização em ~90 dias sob minha coordenação |
+
+</div>
+
+- **ERP próprio substituindo o TOTVS Protheus**, em produção, com 7 de 10 módulos ativos e cobertura acompanhada mensalmente com a diretoria
+- **Central de atendimento WhatsApp** construída do zero, substituindo ferramenta terceira e operando o comercial da empresa
+- **CRM próprio** substituindo o RD Station, com economia estimada acima de R$ 2.700/mês
+- **Sistema de propostas, e-mail corporativo próprio e dashboards** de TI e comercial, todos em produção
+- **Site e loja virtual**: visitas 33% acima desde maio/2026, com página de Outlet 39% mais rápida no mobile
+- **Segurança**: MFA em implantação em todo o ecossistema, monitoramento de 5 sistemas críticos, auditoria de código e LGPD no dia a dia
+- **Gestão**: apresentação executiva mensal com entregas, cobertura do ERP, riscos e pedido de decisão
+
+## Sistemas em produção
+
+> Código corporativo privado. Aqui está o problema, a arquitetura e as decisões.
+
+### ERP corporativo proprietário
+
+Substitui processos do TOTVS Protheus em uma indústria. Logística e Manutenção concluídos, Compras implantado, Comercial, PCP, Produção e Controladoria em andamento.
+
+- Fluxos de aprovação ponta a ponta: solicitação, pedido e financeiro
+- Autenticação centralizada com Keycloak (OIDC), papéis e grupos por área
+- Auditoria de alterações, logs centralizados e mapa de cobertura por módulo
+
+`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Keycloak`
+
+### Central de conversas WhatsApp
+
+Atendimento comercial via API oficial do WhatsApp, integrado ao CRM. Desenvolvida e mantida por mim, do backend à tela de atendimento.
+
+- Templates oficiais Meta, webhooks em tempo real e régua de cadência
+- Login por convite, sessão httpOnly, papéis de acesso e auditoria de segurança de código
+- Retenção de conversas e mídia com política LGPD
+
+`Node.js` `TypeScript` `Express` `Next.js` `MySQL`
+
+### Automação e integrações
+
+- Automações de CRM e régua comercial devolvendo **122,4 horas/mês** à operação
+- Integrações entre ERP, CRM, WhatsApp, e-mail e dashboards
+- Deploy automatizado com GitHub Actions e monitoramento dos sistemas críticos
+
+`TypeScript` `Go` `Python` `Docker` `GitHub Actions` `n8n`
+
+## Segurança aplicada
+
+Não trato segurança como checklist. Ela entra no código e na operação:
+
+- Testes automatizados de autenticação, RBAC, segredo de webhook, rate limit e retenção LGPD nos sistemas que desenvolvo
+- MFA, política de senha, sessão segura e revisão de código com foco em AppSec
+- Monitoramento, bloqueio de ataques e plano de resposta a incidentes em construção
+- Conscientização da equipe contra engenharia social, com caso real apresentado à diretoria
 
 ## Stack
 
 <div align="center">
 
-**Infra e segurança**<br>
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,powershell,nginx,docker&theme=dark" height="44" alt="Linux, Ubuntu, Bash, PowerShell, Nginx, Docker" />
-
-**Backend**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,ts,express,python,php&theme=dark" height="44" alt="Node.js, TypeScript, Express, Python, PHP" />
+**Backend e dados**<br>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,express,go,python,postgres,mysql,redis&theme=dark" height="44" alt="Java, Spring, Node.js, TypeScript, Express, Go, Python, PostgreSQL, MySQL, Redis" />
 
 **Frontend**<br>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" height="44" alt="React, Next.js, HTML, CSS, Tailwind" />
 
-**Dados e DevOps**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,git,github,githubactions&theme=dark" height="44" alt="PostgreSQL, MySQL, Redis, Git, GitHub, GitHub Actions" />
+**Infra e DevOps**<br>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,powershell,nginx,docker,git,github,githubactions&theme=dark" height="44" alt="Linux, Ubuntu, Bash, PowerShell, Nginx, Docker, Git, GitHub, GitHub Actions" />
 
 <br>
 
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 ![OAuth2 / OIDC](https://img.shields.io/badge/OAuth2_/_OIDC-EB5424?style=flat-square&logo=auth0&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square)
 ![WhatsApp Cloud API](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-555555?style=flat-square)
 ![LGPD](https://img.shields.io/badge/LGPD-009C3B?style=flat-square)
 ![TOTVS Protheus](https://img.shields.io/badge/TOTVS_Protheus_(ADVPL)-1A3A6B?style=flat-square)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
 </div>
-
-## Em números
-
-<div align="center">
-
-| **5+ anos** | **69% do ERP** | **122,4 h/mês** | **Segurança** |
-|:---:|:---:|:---:|:---:|
-| trabalhando com TI | 25 de 36 submódulos ativos (nov/2026) | devolvidas por automação | MFA, auditoria de código e LGPD no dia a dia |
-
-</div>
-
-## Projetos em produção
-
-> Sistemas corporativos com código privado. Aqui descrevo o problema, a arquitetura e as decisões.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### SIGA Chat + CRM
-
-**Central de conversas da Akafloor · base do [LeadSync 360](https://leadsync360.com.br)**
-
-Atendimento comercial via API oficial do WhatsApp, integrado ao CRM. Substituiu uma ferramenta terceira, opera o comercial da empresa e virou produto.
-
-- Sincroniza automações do CRM com a tela de atendimento
-- Templates oficiais Meta e webhooks em tempo real
-- Auditoria de segurança, login por convite, sessão httpOnly e papéis de acesso
-- Política de retenção LGPD com base quente e arquivo frio
-
-`Node.js` `TypeScript` `Express` `Next.js` `MySQL`
-
-</td>
-<td width="50%" valign="top">
-
-### SIGA ERP
-
-**ERP corporativo proprietário · em produção**
-
-ERP desenvolvido do zero, substituindo processos do TOTVS Protheus.
-
-- 69% de cobertura em nov/2026: 25 de 36 submódulos e 7 de 10 módulos ativos
-- Logística e Manutenção concluídos; Compras implantado; Comercial, PCP, Produção e Controladoria em andamento
-- Fluxos de aprovação ponta a ponta (solicitação → pedido → financeiro)
-- Autenticação centralizada com Keycloak (OIDC)
-- Mapa de cobertura por módulo acompanhado mensalmente com a diretoria
-
-`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Keycloak`
-
-</td>
-</tr>
-</table>
-
-## Coordenação de equipe
-
-Coordeno a TI respondendo direto à diretoria, com equipe de desenvolvimento e suporte.
-
-| | |
-|:--|:--|
-| **Rotina do time** | Dailys, sprints e backlog priorizado com as áreas de negócio |
-| **Diretoria** | Apresentação executiva mensal com entregas, cobertura do ERP e riscos |
-| **Priorização** | Roadmap conduzido com equipe enxuta, protegendo o time de demandas fora do plano |
-| **Processo** | Fluxos desenhados com Compras e Financeiro e validados antes do desenvolvimento |
 
 ## Formação e certificações
 
 ![Cibersegurança](https://img.shields.io/badge/Tecnólogo-Cibersegurança-1F6FEB?style=flat-square)
-![Engenharia de Software](https://img.shields.io/badge/Bacharelado-Ciência_da_Computação(cursando)-8957E5?style=flat-square)
+![Ciência da Computação](https://img.shields.io/badge/Bacharelado-Ciência_da_Computação_(cursando)-8957E5?style=flat-square)
 ![Claude Code 101](https://img.shields.io/badge/Anthropic-Claude_Code_101-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code in Action](https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Linux Fundamentos](https://img.shields.io/badge/FIAP-Linux_Fundamentos-ED145B?style=flat-square)
 ![Cloud Fundamentals](https://img.shields.io/badge/FIAP-Cloud_Fundamentals-ED145B?style=flat-square)
 ![Project Management](https://img.shields.io/badge/IBM-Project_Management_Fundamentals-054ADA?style=flat-square&logo=ibm&logoColor=white)
 
-## Roadmap de estudos
+## Próximos passos
 
-- [ ] **SC-200** · Microsoft Security Operations Analyst
-- [ ] **SIEM com Wazuh** e monitoramento dos sistemas críticos
+- [ ] Concluir o ERP próprio e virar a chave de projeto para produto
 - [ ] MFA em todo o ecossistema e plano de resposta a incidentes testado
-- [ ] Detecção e resposta: regras, alertas e triagem de incidentes
-- [ ] **AWS Cloud Practitioner**
-- [ ] Repositórios públicos de case com arquitetura e ADRs dos sistemas acima
+- [ ] SIEM com Wazuh monitorando os sistemas críticos
+- [ ] **SC-200** · Microsoft Security Operations Analyst
+- [ ] Cases públicos com arquitetura e decisões dos sistemas acima
 
 ---
 
 <div align="center">
 
-Aberto a conversas sobre **segurança, infraestrutura, integrações e Linux**
+Aberto a conversas sobre **liderança técnica, segurança de aplicações e sistemas que rodam em produção**
 
 [![LinkedIn](https://img.shields.io/badge/Vamos_conversar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/otavioavbelchior/)
 
