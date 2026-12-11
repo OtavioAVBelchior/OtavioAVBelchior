@@ -19,7 +19,7 @@
 ## Sobre mim
 
 - Coordeno a TI de uma indústria: infraestrutura, helpdesk, ERP próprio e automação de processos
-- Desenvolvi do zero sistemas que hoje rodam a operação da empresa: **central de atendimento WhatsApp + CRM**
+- Desenvolvi do zero o **ecossistema SIGA**, que hoje roda a operação da empresa: ERP próprio, central de atendimento WhatsApp, CRM, e-mail e sistema de propostas
 - Tecnólogo em **Cibersegurança**, com foco em segurança defensiva (blue team)
 - Cursando **Ciência da Computação**
 - Usuário de Linux, entusiasta de open source e de automação com IA
@@ -57,9 +57,9 @@
 
 <div align="center">
 
-| **5+ anos** | **2 sistemas** | **Equipe** | **Segurança** |
+| **5+ anos** | **69% do ERP** | **122,4 h/mês** | **Segurança** |
 |:---:|:---:|:---:|:---:|
-| trabalhando com TI | próprios em produção | de dev e suporte sob minha coordenação | auditoria de código e LGPD no dia a dia |
+| trabalhando com TI | 25 de 36 submódulos ativos (nov/2026) | devolvidas por automação | MFA, auditoria de código e LGPD no dia a dia |
 
 </div>
 
@@ -71,11 +71,11 @@
 <tr>
 <td width="50%" valign="top">
 
-### Central de Conversas + CRM
+### SIGA Chat + CRM
 
-**[LeadSync 360](https://leadsync360.com.br)**
+**Central de conversas da Akafloor · base do [LeadSync 360](https://leadsync360.com.br)**
 
-Atendimento comercial via API oficial do WhatsApp, integrado ao CRM. Substituiu uma ferramenta terceira, opera o comercial da empresa e é vendido como produto.
+Atendimento comercial via API oficial do WhatsApp, integrado ao CRM. Substituiu uma ferramenta terceira, opera o comercial da empresa e virou produto.
 
 - Sincroniza automações do CRM com a tela de atendimento
 - Templates oficiais Meta e webhooks em tempo real
@@ -87,18 +87,19 @@ Atendimento comercial via API oficial do WhatsApp, integrado ao CRM. Substituiu 
 </td>
 <td width="50%" valign="top">
 
-### ERP interno
+### SIGA ERP
 
-**Indústria · em produção**
+**ERP corporativo proprietário · em produção**
 
-ERP desenvolvido do zero, com equipe de 2 devs, substituindo processos do TOTVS Protheus.
+ERP desenvolvido do zero, substituindo processos do TOTVS Protheus.
 
-- Logística e Manutenção concluídos; Compras, Produção, PCP e Controladoria em andamento
+- 69% de cobertura em nov/2026: 25 de 36 submódulos e 7 de 10 módulos ativos
+- Logística e Manutenção concluídos; Compras implantado; Comercial, PCP, Produção e Controladoria em andamento
 - Fluxos de aprovação ponta a ponta (solicitação → pedido → financeiro)
 - Autenticação centralizada com Keycloak (OIDC)
 - Mapa de cobertura por módulo acompanhado mensalmente com a diretoria
 
-`React` `TypeScript` `PostgreSQL` `Keycloak`
+`Java` `Spring Boot` `React` `TypeScript` `PostgreSQL` `Keycloak`
 
 </td>
 </tr>
@@ -128,7 +129,8 @@ Coordeno a TI respondendo direto à diretoria, com equipe de desenvolvimento e s
 ## Roadmap de estudos
 
 - [ ] **SC-200** · Microsoft Security Operations Analyst
-- [ ] **SIEM com Wazuh** em VPS própria, monitorando meus projetos
+- [ ] **SIEM com Wazuh** e monitoramento dos sistemas críticos
+- [ ] MFA em todo o ecossistema e plano de resposta a incidentes testado
 - [ ] Detecção e resposta: regras, alertas e triagem de incidentes
 - [ ] **AWS Cloud Practitioner**
 - [ ] Repositórios públicos de case com arquitetura e ADRs dos sistemas acima
