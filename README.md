@@ -2,7 +2,7 @@
 
 # Otávio Belchior
 
-### Coordenador de TI e líder técnico na Akafloor · Ecossistema SIGA (ERP, WhatsApp, CRM) · Segurança da Informação e AppSec
+### Coordenador de TI | Tech Lead | Segurança da Informação (AppSec) | Sistemas corporativos em produção
 
 *Construo sistemas que rodam em produção e protejo o que construo.*
 
