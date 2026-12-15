@@ -86,7 +86,7 @@ Não trato segurança como checklist. Ela entra no código e na operação:
 <div align="center">
 
 **Backend e dados**<br>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,express,go,python,postgres,mysql,redis&theme=dark" height="44" alt="Java, Spring, Node.js, TypeScript, Express, Go, Python, PostgreSQL, MySQL, Redis" />
+<img src="https://skillicons.dev/icons?i=nodejs,ts,express,go,python,postgres,mysql,redis&theme=dark" height="44" alt="Node.js, TypeScript, Express, Go, Python, PostgreSQL, MySQL, Redis" />
 
 **Frontend**<br>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" height="44" alt="React, Next.js, HTML, CSS, Tailwind" />
