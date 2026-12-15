@@ -2,9 +2,9 @@
 
 # Otávio Belchior
 
-### Coordenador de TI | Tech Lead | Segurança da Informação (AppSec) | Sistemas corporativos em produção
+### Coordenador de TI | Gestão de Projetos de TI | Tech Lead | Sistemas corporativos em produção
 
-*Construo sistemas que rodam em produção e protejo o que construo.*
+*Gestão de TI com equipe própria, metas mensais e sistemas corporativos em produção.*
 
 <br>
 
@@ -18,17 +18,17 @@
 
 ## O que eu faço
 
-Coordeno a TI de uma indústria e respondo direto à diretoria. Minha rotina mistura três frentes que normalmente ficam em pessoas diferentes: **liderar a equipe e o roadmap**, **construir os sistemas** e **proteger o que está em produção**.
+Coordeno a área de TI de uma indústria, com reporte à diretoria, equipe própria de desenvolvimento e programa de estágio. Minha gestão cobre **equipe e metas por frente**, **projetos de sistemas corporativos** e **operação com segurança**, incluindo fornecedores, contratos e orçamento de TI como competência de gestão.
 
-Tecnólogo em **Cibersegurança**, cursando **Ciência da Computação**. Foco em segurança defensiva e AppSec aplicado a sistema real, não a laboratório.
+Tecnólogo em **Cibersegurança**, cursando **Ciência da Computação**. Segurança da informação entra na minha gestão como prática permanente, não como área separada da operação.
 
 ## Resultados na Akafloor
 
 <div align="center">
 
-| **69% do ERP próprio** | **122,4 h/mês** | **133 ataques** | **3,1 mil commits** |
+| **69% do ERP próprio** | **122,4 h/mês** | **133 ataques** | **R$ 2.700/mês** |
 |:---:|:---:|:---:|:---:|
-| 25 de 36 submódulos ativos em nov/2026 | devolvidas à operação por automação | bloqueados em 16 dias de monitoramento | da organização em ~90 dias sob minha coordenação |
+| 25 de 36 submódulos no fechamento de 2026 | devolvidas à operação por automação | bloqueados em 16 dias de monitoramento | de economia com CRM próprio substituindo ferramenta externa |
 
 </div>
 
@@ -38,7 +38,7 @@ Tecnólogo em **Cibersegurança**, cursando **Ciência da Computação**. Foco e
 - **Sistema de propostas, e-mail corporativo próprio e dashboards** de TI e comercial, todos em produção
 - **Site e loja virtual**: visitas 33% acima desde maio/2026, com página de Outlet 39% mais rápida no mobile
 - **Segurança**: MFA em implantação em todo o ecossistema, monitoramento de 5 sistemas críticos, auditoria de código e LGPD no dia a dia
-- **Gestão**: apresentação executiva mensal com entregas, cobertura do ERP, riscos e pedido de decisão
+- **Gestão**: metas por frente acompanhadas mensalmente no ritual de gestão, estruturação da equipe com análise de custo, programa de estágio, contratações, fornecedores e contratos de tecnologia
 
 ## Sistemas em produção
 
@@ -127,7 +127,7 @@ Não trato segurança como checklist. Ela entra no código e na operação:
 
 <div align="center">
 
-Aberto a conversas sobre **liderança técnica, segurança de aplicações e sistemas que rodam em produção**
+Aberto a conversas sobre **gestão de TI, gestão de projetos e sistemas corporativos em produção**
 
 [![LinkedIn](https://img.shields.io/badge/Vamos_conversar_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/otavioavbelchior/)
 
